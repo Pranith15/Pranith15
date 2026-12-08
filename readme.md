@@ -1,118 +1,133 @@
-&#x20;\<div align="center">
+<div align="center">
 
-# Pranith 👋
+# Pranith Bitling
 
-### Python Full Stack Developer | Django | React.js | REST APIs
+### Python Full Stack Developer
 
-**B.Tech Graduate · Computer Science and Engineering (Data Science)**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranith-bitling-274269262)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pranith15)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
-Aspiring Software Developer passionate about building responsive web applications, developing backend APIs, managing databases, and continuously learning new technologies.
+**B.Tech in Computer Science and Engineering — Data Science**
 
-\<p>   \<a href="[https://linkedin.com/in/pranith-bitling-274269262](https://linkedin.com/in/pranith-bitling-274269262)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Pranith15](https://github.com/Pranith15)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+Aspiring software developer specializing in Python full-stack development, REST API design, database management, and responsive web applications.
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Building+Full+Stack+Web+Applications;Learning+Python+and+Django;Developing+with+React.js;Turning+Ideas+Into+Projects](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&pause=1200\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Building+Full+Stack+Web+Applications;Learning+Python+and+Django;Developing+with+React.js;Turning+Ideas+Into+Projects)" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Python+Full+Stack+Developer;Django+%7C+React+%7C+REST+APIs;Building+Scalable+Web+Applications" />
 
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 B.Tech graduate in Computer Science and Engineering (Data Science).
-- 💻 Interested in Python Full Stack Development and Software Engineering.
-- 🌐 Experienced in building frontend applications using React.js, HTML, CSS, and JavaScript.
-- ⚙️ Familiar with backend development using Python, Django, and Django REST Framework.
-- 🗄️ Knowledge of SQL, MySQL, database management, and CRUD operations.
-- 🚀 Developed projects involving full-stack application development and database integration.
-- 📚 Continuously improving my technical skills and problem-solving abilities.
-- 🎯 Looking for entry-level opportunities as a Python Developer, Full Stack Developer, or Software Developer.
+- Computer Science graduate focused on Python Full Stack Development.
+- Experienced in building responsive frontend interfaces with React.js.
+- Developed backend services and REST APIs using Django and Django REST Framework.
+- Familiar with MySQL, SQLite, database design, and CRUD operations.
+- Passionate about clean code, problem-solving, and continuous learning.
+- Seeking entry-level opportunities as a **Python Developer**, **Full Stack Developer**, or **Software Developer**.
 
-## 🛠️ Technical Skills
+---
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,django,js,react,html,css,mysql,sqlite,git,github,postman,vscode&perline=6](https://skillicons.dev/icons?i=python,django,js,react,html,css,mysql,sqlite,git,github,postman,vscode\&perline=6)" /> \</p>
+## Technical Skills
 
-| Category              | Skills                                                          |
-| --------------------- | --------------------------------------------------------------- |
-| Programming Languages | Python, JavaScript, SQL                                         |
-| Frontend Development  | React.js, HTML5, CSS3                                           |
-| Backend Development   | Python, Django, Django REST Framework                           |
-| Database Management   | MySQL, SQLite                                                   |
-| Tools & Platforms     | Git, GitHub, VS Code, Postman                                   |
-| Concepts              | REST APIs, CRUD Operations, Authentication, Database Management |
+<div align="center">
 
-## 🚀 Featured Projects
+<img src="https://skillicons.dev/icons?i=python,django,javascript,react,html,css,mysql,sqlite,git,github,postman,vscode&perline=6" />
 
-### 1. Employee Management System
+</div>
 
-**Tech Stack:** React.js · Django REST Framework · Python · MySQL
+| Area | Technologies |
+|---|---|
+| Programming Languages | Python, JavaScript, SQL |
+| Frontend Development | React.js, HTML5, CSS3 |
+| Backend Development | Python, Django, Django REST Framework |
+| Databases | MySQL, SQLite |
+| Developer Tools | Git, GitHub, VS Code, Postman |
+| Core Concepts | REST APIs, CRUD, Authentication, Database Management |
 
-A full-stack web application designed to simplify employee management and administrative operations.
+---
 
-- Developed a React-based frontend for employee and administrative operations.
-- Built backend REST APIs using Django REST Framework.
-- Integrated MySQL for database management.
-- Worked on employee management, department management, attendance, leave management, and payroll-related modules.
-- Implemented authentication and role-based access concepts.
+## Featured Projects
 
-### 2. Brew Haven — Coffee Shop Website
+### Employee Management System
 
-**Tech Stack:** React.js · Django · Python · MySQL · JavaScript · HTML · CSS
+**React.js · Django REST Framework · Python · MySQL**
 
-A coffee shop web application designed to provide users with an interactive and responsive browsing experience.
+A full-stack application for managing employees and administrative operations.
 
-- Developed a responsive frontend using React.js.
-- Worked on backend functionality using Django.
-- Integrated frontend and backend through API communication.
-- Focused on user-friendly navigation and responsive UI design.
-- Worked on full-stack application deployment.
+- Built an interactive React.js frontend.
+- Developed REST APIs using Django REST Framework.
+- Implemented employee, department, attendance, and leave management modules.
+- Integrated MySQL for persistent data storage.
+- Applied authentication and role-based access concepts.
 
-### 3. Support Ticket Management System
+### Brew Haven — Coffee Shop Website
 
-**Tech Stack:** React.js · Django · Python · MySQL
+**React.js · Django · Python · MySQL · JavaScript**
 
-A full-stack application designed to manage and track customer support requests.
+A responsive, full-stack coffee shop application focused on usability and a modern browsing experience.
 
-- Developed frontend components using React.js.
-- Created backend functionality using Django.
-- Used MySQL for storing and managing support ticket information.
-- Implemented ticket management functionality.
-- Practiced frontend-backend integration.
+- Designed a responsive React.js interface.
+- Developed Django backend functionality.
+- Connected frontend and backend through REST APIs.
+- Implemented responsive layouts and intuitive navigation.
+- Worked on application integration and deployment.
 
-### 4. Django To-Do Application
+### Support Ticket Management System
 
-**Tech Stack:** Python · Django · SQLite · HTML · CSS
+**React.js · Django · Python · MySQL**
 
-A task management application that allows users to organize and manage their daily activities.
+A web-based system for creating, organizing, and tracking customer support requests.
+
+- Developed reusable React.js frontend components.
+- Built ticket management functionality with Django.
+- Used MySQL for storing support and user data.
+- Integrated frontend workflows with backend APIs.
+- Implemented CRUD operations.
+
+### Django To-Do Application
+
+**Python · Django · SQLite · HTML · CSS**
+
+A task management application for organizing daily activities.
 
 - Implemented user authentication.
-- Developed task creation and management functionality.
+- Developed task creation, editing, and deletion features.
 - Used Django models for database operations.
-- Integrated SQLite for data storage.
-- Practiced Django MVT architecture and CRUD operations.
+- Applied Django MVT architecture and CRUD principles.
+- Stored application data using SQLite.
 
-## 📚 Currently Learning
+---
 
-- Strengthening Python programming and OOP concepts.
-- Improving Django and Django REST Framework.
-- Practicing React.js, JavaScript, and frontend development.
-- Learning advanced SQL queries and database optimization.
-- Improving Data Structures and Algorithms.
-- Practicing technical interviews and problem-solving.
+## Currently Learning
 
-## 🎯 Career Objective
+- Advanced Python and Object-Oriented Programming
+- Django REST Framework and API development
+- React.js and modern JavaScript
+- SQL optimization and database design
+- Data Structures and Algorithms
+- Software development interview preparation
 
-Aspiring Python Full Stack Developer seeking an entry-level software development opportunity where I can apply my programming knowledge, develop practical applications, learn new technologies, and grow as a software developer.
+---
 
-## 🤝 Let's Connect
+## Career Objective
 
-I'm open to entry-level software development opportunities, internships, collaborative projects, and learning experiences.
+Seeking an entry-level software development position where I can contribute to meaningful projects, strengthen my technical expertise, and grow within a professional engineering team.
 
-\<p>   \<a href="[https://github.com/Pranith15](https://github.com/Pranith15)">GitHub\</a> ·   \<a href="[https://linkedin.com/in/pranith-bitling-274269262](https://linkedin.com/in/pranith-bitling-274269262)">LinkedIn\</a> \</p>
+---
 
-\<div align="center">
+## Connect With Me
 
-**Thanks for visiting my profile! ⭐**
+<div align="center">
 
-*Keep Learning · Keep Building · Keep Growing*
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pranith_Bitling-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pranith-bitling-274269262)
+[![GitHub](https://img.shields.io/badge/GitHub-Pranith15-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Pranith15)
 
-\</div>
+</div>
+
+<div align="center">
+
+⭐ Thank you for visiting my profile!
+
+</div>
